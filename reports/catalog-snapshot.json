@@ -1,0 +1,49 @@
+{
+  "date": "2026-12-10",
+  "queries": [
+    "live2d",
+    "asset validation",
+    "verification before completion"
+  ],
+  "query_runs": [
+    {
+      "query": "live2d",
+      "skills_sh": "ok",
+      "skillsmp": "ok",
+      "skills_sh_candidates": 22,
+      "skillsmp_candidates": 9
+    },
+    {
+      "query": "asset validation",
+      "skills_sh": "ok",
+      "skillsmp": "ok",
+      "skills_sh_candidates": 93,
+      "skillsmp_candidates": 7
+    },
+    {
+      "query": "verification before completion",
+      "skills_sh": "ok",
+      "skillsmp": "ok",
+      "skills_sh_candidates": 97,
+      "skillsmp_candidates": 8
+    }
+  ],
+  "family_count_before_semantic_screen": 233,
+  "reviewed": [
+    {
+      "canonical_key": "obra/superpowers:verification-before-completion",
+      "skills_sh_install_display": "309.9K",
+      "skillsmp_repo_stars": 332581
+    },
+    {
+      "canonical_key": "hkuds/cli-anything:cli-anything-live2d",
+      "skills_sh_install_display": "436",
+      "skillsmp_repo_stars": 70866
+    },
+    {
+      "canonical_key": "ariakage/live2d-agent-kit:live2d-agent-kit",
+      "skills_sh_install_display": "8",
+      "skillsmp_repo_stars": null
+    }
+  ]
+}

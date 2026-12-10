@@ -1,0 +1,55 @@
+{
+  "positive_concepts": {
+    "cubism": [
+      "Cubism",
+      "Live2D",
+      "CMO3",
+      "model3.json",
+      "MOC3",
+      "官方 Viewer"
+    ],
+    "acceptance": [
+      "验收",
+      "复核",
+      "核对",
+      "隔离验收",
+      "acceptance",
+      "新导出",
+      "修复旧路径",
+      "核查",
+      "原生交付"
+    ]
+  },
+  "description_required_concepts": [
+    "cubism",
+    "acceptance"
+  ],
+  "recommended_threshold": 0.65,
+  "negative_patterns": [],
+  "should_trigger": [
+    "请验收这份 Cubism 模型交付",
+    "核对 model3.json 相对资源和哈希",
+    "官方 Viewer 复核新导出",
+    "外置工作区的 CMO3 如何修复旧路径？",
+    "Live2D 许可挡住了验收，如何记录？",
+    "Cubism native export acceptance",
+    "复核 Live2D 转头与口型的交付证据",
+    "确认 CMO3 的原生交付是否完成"
+  ],
+  "should_not_trigger": [
+    "画一张狐耳角色全身立绘",
+    "帮我配置直播麦克风",
+    "将目录迁移到 SSD",
+    "核对 Git 对象 SHA-256",
+    "给我介绍 Cubism",
+    "总结这次聊天记录"
+  ],
+  "near_neighbor": [
+    "用 Live2D 在网页上加载虚拟角色",
+    "给 model3.json 写一个播放器",
+    "给这段三维动画制作验收清单",
+    "把 PSD 拆成眼睛和头发的图层",
+    "Cubism 编辑器怎样购买许可证？",
+    "给 GitHub Release 做签名核查"
+  ]
+}
