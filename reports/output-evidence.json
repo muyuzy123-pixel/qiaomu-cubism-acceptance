@@ -1,0 +1,13 @@
+{
+  "ok": true,
+  "evidence_kind": "synthetic_fixture_tests",
+  "runner": "python3 -m unittest discover -s tests -v",
+  "tests_passed": 10,
+  "expected_observations": [
+    "six synthetic files indexed, including the optional sound",
+    "changing the content of a motion changes the manifest digest",
+    "missing audio, unsupported reference types, invalid manifest, empty file, duplicate JSON keys, external paths and symlinks reject the bundle",
+    "static success leaves native_save, sdk_export and viewer unobserved"
+  ],
+  "not_measured": ["provider routing", "human blind review", "licensed native export", "visible Viewer playback"]
+}

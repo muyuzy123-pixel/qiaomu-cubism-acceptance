@@ -1,0 +1,263 @@
+{
+  "ok": true,
+  "threshold": 0.65,
+  "description_concepts": [
+    "acceptance",
+    "cubism"
+  ],
+  "missing_description_concepts": [],
+  "summary": {
+    "total": 20,
+    "passed": 20,
+    "false_positive": 0,
+    "false_negative": 0,
+    "pass_rate": 1.0
+  },
+  "failures": [],
+  "results": {
+    "should_trigger": [
+      {
+        "prompt": "请验收这份 Cubism 模型交付",
+        "family": "default",
+        "expected_trigger": true,
+        "predicted_trigger": true,
+        "passed": true,
+        "score": 0.667,
+        "matched_concepts": [
+          "acceptance",
+          "cubism"
+        ],
+        "negative_pattern": null
+      },
+      {
+        "prompt": "核对 model3.json 相对资源和哈希",
+        "family": "default",
+        "expected_trigger": true,
+        "predicted_trigger": true,
+        "passed": true,
+        "score": 0.667,
+        "matched_concepts": [
+          "acceptance",
+          "cubism"
+        ],
+        "negative_pattern": null
+      },
+      {
+        "prompt": "官方 Viewer 复核新导出",
+        "family": "default",
+        "expected_trigger": true,
+        "predicted_trigger": true,
+        "passed": true,
+        "score": 0.667,
+        "matched_concepts": [
+          "acceptance",
+          "cubism"
+        ],
+        "negative_pattern": null
+      },
+      {
+        "prompt": "外置工作区的 CMO3 如何修复旧路径？",
+        "family": "default",
+        "expected_trigger": true,
+        "predicted_trigger": true,
+        "passed": true,
+        "score": 0.667,
+        "matched_concepts": [
+          "acceptance",
+          "cubism"
+        ],
+        "negative_pattern": null
+      },
+      {
+        "prompt": "Live2D 许可挡住了验收，如何记录？",
+        "family": "default",
+        "expected_trigger": true,
+        "predicted_trigger": true,
+        "passed": true,
+        "score": 0.667,
+        "matched_concepts": [
+          "acceptance",
+          "cubism"
+        ],
+        "negative_pattern": null
+      },
+      {
+        "prompt": "Cubism native export acceptance",
+        "family": "default",
+        "expected_trigger": true,
+        "predicted_trigger": true,
+        "passed": true,
+        "score": 0.667,
+        "matched_concepts": [
+          "acceptance",
+          "cubism"
+        ],
+        "negative_pattern": null
+      },
+      {
+        "prompt": "复核 Live2D 转头与口型的交付证据",
+        "family": "default",
+        "expected_trigger": true,
+        "predicted_trigger": true,
+        "passed": true,
+        "score": 0.667,
+        "matched_concepts": [
+          "acceptance",
+          "cubism"
+        ],
+        "negative_pattern": null
+      },
+      {
+        "prompt": "确认 CMO3 的原生交付是否完成",
+        "family": "default",
+        "expected_trigger": true,
+        "predicted_trigger": true,
+        "passed": true,
+        "score": 0.667,
+        "matched_concepts": [
+          "acceptance",
+          "cubism"
+        ],
+        "negative_pattern": null
+      }
+    ],
+    "should_not_trigger": [
+      {
+        "prompt": "画一张狐耳角色全身立绘",
+        "family": "default",
+        "expected_trigger": false,
+        "predicted_trigger": false,
+        "passed": true,
+        "score": 0.0,
+        "matched_concepts": [],
+        "negative_pattern": null
+      },
+      {
+        "prompt": "帮我配置直播麦克风",
+        "family": "default",
+        "expected_trigger": false,
+        "predicted_trigger": false,
+        "passed": true,
+        "score": 0.0,
+        "matched_concepts": [],
+        "negative_pattern": null
+      },
+      {
+        "prompt": "将目录迁移到 SSD",
+        "family": "default",
+        "expected_trigger": false,
+        "predicted_trigger": false,
+        "passed": true,
+        "score": 0.0,
+        "matched_concepts": [],
+        "negative_pattern": null
+      },
+      {
+        "prompt": "核对 Git 对象 SHA-256",
+        "family": "default",
+        "expected_trigger": false,
+        "predicted_trigger": false,
+        "passed": true,
+        "score": 0.333,
+        "matched_concepts": [
+          "acceptance"
+        ],
+        "negative_pattern": null
+      },
+      {
+        "prompt": "给我介绍 Cubism",
+        "family": "default",
+        "expected_trigger": false,
+        "predicted_trigger": false,
+        "passed": true,
+        "score": 0.333,
+        "matched_concepts": [
+          "cubism"
+        ],
+        "negative_pattern": null
+      },
+      {
+        "prompt": "总结这次聊天记录",
+        "family": "default",
+        "expected_trigger": false,
+        "predicted_trigger": false,
+        "passed": true,
+        "score": 0.0,
+        "matched_concepts": [],
+        "negative_pattern": null
+      }
+    ],
+    "near_neighbor": [
+      {
+        "prompt": "用 Live2D 在网页上加载虚拟角色",
+        "family": "default",
+        "expected_trigger": false,
+        "predicted_trigger": false,
+        "passed": true,
+        "score": 0.333,
+        "matched_concepts": [
+          "cubism"
+        ],
+        "negative_pattern": null
+      },
+      {
+        "prompt": "给 model3.json 写一个播放器",
+        "family": "default",
+        "expected_trigger": false,
+        "predicted_trigger": false,
+        "passed": true,
+        "score": 0.333,
+        "matched_concepts": [
+          "cubism"
+        ],
+        "negative_pattern": null
+      },
+      {
+        "prompt": "给这段三维动画制作验收清单",
+        "family": "default",
+        "expected_trigger": false,
+        "predicted_trigger": false,
+        "passed": true,
+        "score": 0.333,
+        "matched_concepts": [
+          "acceptance"
+        ],
+        "negative_pattern": null
+      },
+      {
+        "prompt": "把 PSD 拆成眼睛和头发的图层",
+        "family": "default",
+        "expected_trigger": false,
+        "predicted_trigger": false,
+        "passed": true,
+        "score": 0.0,
+        "matched_concepts": [],
+        "negative_pattern": null
+      },
+      {
+        "prompt": "Cubism 编辑器怎样购买许可证？",
+        "family": "default",
+        "expected_trigger": false,
+        "predicted_trigger": false,
+        "passed": true,
+        "score": 0.333,
+        "matched_concepts": [
+          "cubism"
+        ],
+        "negative_pattern": null
+      },
+      {
+        "prompt": "给 GitHub Release 做签名核查",
+        "family": "default",
+        "expected_trigger": false,
+        "predicted_trigger": false,
+        "passed": true,
+        "score": 0.333,
+        "matched_concepts": [
+          "acceptance"
+        ],
+        "negative_pattern": null
+      }
+    ]
+  }
+}

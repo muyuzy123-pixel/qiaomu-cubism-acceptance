@@ -1,0 +1,19 @@
+{
+  "name": "qiaomu-cubism-acceptance",
+  "version": "1.0.0",
+  "owner": "muyuzy123-pixel",
+  "updated_at": "2026-12-10",
+  "status": "active",
+  "maturity_tier": "governed",
+  "lifecycle_stage": "release",
+  "context_budget_tier": "production",
+  "review_cadence": "quarterly and after Cubism or model schema changes",
+  "intent": {
+    "job_to_be_done": "验收新导出的 Live2D 模型并交接可核对的证据",
+    "target_users": ["模型师","技术美术","集成与验收工程师"],
+    "inputs": ["授权的本地候选工程或运行入口","项目验收约定"],
+    "outputs": ["引用文件 SHA-256 清单","原生与 Viewer 分项验收记录"],
+    "exclusions": ["生成插画","通用仓库备份","分发 SDK","许可证处理"]
+  },
+  "release_gates": ["routing-smoke","fixture-tests","secret-scan","source-review","branch-pr","release","clean-install"]
+}
